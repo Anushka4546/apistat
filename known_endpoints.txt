@@ -1,0 +1,5 @@
+/api/customers
+/api/customers/{id}
+/api/orders
+/api/orders/{id}
+/api/login

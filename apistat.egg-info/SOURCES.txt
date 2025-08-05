@@ -1,0 +1,7 @@
+setup.py
+apistat.egg-info/PKG-INFO
+apistat.egg-info/SOURCES.txt
+apistat.egg-info/dependency_links.txt
+apistat.egg-info/entry_points.txt
+apistat.egg-info/requires.txt
+apistat.egg-info/top_level.txt
